@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+<rect width="820" height="360" fill="#1a0f0d"/>
+<text x="40" y="42" font-family="Georgia,serif" font-size="24" fill="#f3d9c8">Profundidade de campo por abertura</text>
+<text x="40" y="66" font-family="monospace" font-size="13" fill="#d8a88f">50 mm · foco a 3 m · full-frame (círculo de confusão 0,029 mm)</text>
+<line x1="80" y1="300.00" x2="780" y2="300.00" stroke="#4a2c24" stroke-dasharray="3 4"/>
+<text x="72" y="304.00" text-anchor="end" font-family="monospace" font-size="12" fill="#d8a88f">0,0 m</text>
+<line x1="80" y1="242.50" x2="780" y2="242.50" stroke="#4a2c24" stroke-dasharray="3 4"/>
+<text x="72" y="246.50" text-anchor="end" font-family="monospace" font-size="12" fill="#d8a88f">1,3 m</text>
+<line x1="80" y1="185.00" x2="780" y2="185.00" stroke="#4a2c24" stroke-dasharray="3 4"/>
+<text x="72" y="189.00" text-anchor="end" font-family="monospace" font-size="12" fill="#d8a88f">2,7 m</text>
+<line x1="80" y1="127.50" x2="780" y2="127.50" stroke="#4a2c24" stroke-dasharray="3 4"/>
+<text x="72" y="131.50" text-anchor="end" font-family="monospace" font-size="12" fill="#d8a88f">4,0 m</text>
+<line x1="80" y1="70.00" x2="780" y2="70.00" stroke="#4a2c24" stroke-dasharray="3 4"/>
+<text x="72" y="74.00" text-anchor="end" font-family="monospace" font-size="12" fill="#d8a88f">5,4 m</text>
+<polyline points="80.00,287.63 180.00,282.52 280.00,275.27 380.00,264.18 480.00,249.25 580.00,224.09 680.00,187.85 780.00,100.00" fill="none" stroke="#ff5a3c" stroke-width="3"/>
+<circle cx="80.00" cy="287.63" r="5" fill="#ffb84d"/>
+<text x="80.00" y="275.63" text-anchor="middle" font-family="monospace" font-size="12" fill="#f3d9c8">0,29 m</text>
+<text x="80.00" y="324" text-anchor="middle" font-family="monospace" font-size="13" fill="#d8a88f">f/1.4</text>
+<circle cx="180.00" cy="282.52" r="5" fill="#ffb84d"/>
+<text x="180.00" y="270.52" text-anchor="middle" font-family="monospace" font-size="12" fill="#f3d9c8">0,41 m</text>
+<text x="180.00" y="324" text-anchor="middle" font-family="monospace" font-size="13" fill="#d8a88f">f/2</text>
+<circle cx="280.00" cy="275.27" r="5" fill="#ffb84d"/>
+<text x="280.00" y="263.27" text-anchor="middle" font-family="monospace" font-size="12" fill="#f3d9c8">0,58 m</text>
+<text x="280.00" y="324" text-anchor="middle" font-family="monospace" font-size="13" fill="#d8a88f">f/2.8</text>
+<circle cx="380.00" cy="264.18" r="5" fill="#ffb84d"/>
+<text x="380.00" y="252.18" text-anchor="middle" font-family="monospace" font-size="12" fill="#f3d9c8">0,84 m</text>
+<text x="380.00" y="324" text-anchor="middle" font-family="monospace" font-size="13" fill="#d8a88f">f/4</text>
+<circle cx="480.00" cy="249.25" r="5" fill="#ffb84d"/>
+<text x="480.00" y="237.25" text-anchor="middle" font-family="monospace" font-size="12" fill="#f3d9c8">1,19 m</text>
+<text x="480.00" y="324" text-anchor="middle" font-family="monospace" font-size="13" fill="#d8a88f">f/5.6</text>
+<circle cx="580.00" cy="224.09" r="5" fill="#ffb84d"/>
+<text x="580.00" y="212.09" text-anchor="middle" font-family="monospace" font-size="12" fill="#f3d9c8">1,78 m</text>
+<text x="580.00" y="324" text-anchor="middle" font-family="monospace" font-size="13" fill="#d8a88f">f/8</text>
+<circle cx="680.00" cy="187.85" r="5" fill="#ffb84d"/>
+<text x="680.00" y="175.85" text-anchor="middle" font-family="monospace" font-size="12" fill="#f3d9c8">2,63 m</text>
+<text x="680.00" y="324" text-anchor="middle" font-family="monospace" font-size="13" fill="#d8a88f">f/11</text>
+<circle cx="780.00" cy="100.00" r="5" fill="#ffb84d"/>
+<text x="780.00" y="88.00" text-anchor="middle" font-family="monospace" font-size="12" fill="#f3d9c8">4,69 m</text>
+<text x="780.00" y="324" text-anchor="middle" font-family="monospace" font-size="13" fill="#d8a88f">f/16</text>
+<text x="40" y="344" font-family="monospace" font-size="12" fill="#a87a64">ARA 809 · Fotografia — gráfico gerado pelo próprio código (comando grafico)</text>
+</svg>
